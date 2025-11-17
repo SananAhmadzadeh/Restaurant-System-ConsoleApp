@@ -1,0 +1,17 @@
+C:\Users\geniu\Desktop\VS 2022 - C# Tasks\Restoran console appp\obj\Debug\net9.0\Restoran Console App.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\geniu\Desktop\VS 2022 - C# Tasks\Restoran console appp\obj\Debug\net9.0\Restoran Console App.AssemblyInfoInputs.cache
+C:\Users\geniu\Desktop\VS 2022 - C# Tasks\Restoran console appp\obj\Debug\net9.0\Restoran Console App.AssemblyInfo.cs
+C:\Users\geniu\Desktop\VS 2022 - C# Tasks\Restoran console appp\obj\Debug\net9.0\Restoran Console App.csproj.CoreCompileInputs.cache
+C:\Users\geniu\Desktop\VS 2022 - C# Tasks\Restoran console appp\bin\Debug\net9.0\Restoran Console App.exe
+C:\Users\geniu\Desktop\VS 2022 - C# Tasks\Restoran console appp\bin\Debug\net9.0\Restoran Console App.deps.json
+C:\Users\geniu\Desktop\VS 2022 - C# Tasks\Restoran console appp\bin\Debug\net9.0\Restoran Console App.runtimeconfig.json
+C:\Users\geniu\Desktop\VS 2022 - C# Tasks\Restoran console appp\bin\Debug\net9.0\Restoran Console App.dll
+C:\Users\geniu\Desktop\VS 2022 - C# Tasks\Restoran console appp\bin\Debug\net9.0\Restoran Console App.pdb
+C:\Users\geniu\Desktop\VS 2022 - C# Tasks\Restoran console appp\obj\Debug\net9.0\Restoran Console App.dll
+C:\Users\geniu\Desktop\VS 2022 - C# Tasks\Restoran console appp\obj\Debug\net9.0\refint\Restoran Console App.dll
+C:\Users\geniu\Desktop\VS 2022 - C# Tasks\Restoran console appp\obj\Debug\net9.0\Restoran Console App.pdb
+C:\Users\geniu\Desktop\VS 2022 - C# Tasks\Restoran console appp\obj\Debug\net9.0\Restoran Console App.genruntimeconfig.cache
+C:\Users\geniu\Desktop\VS 2022 - C# Tasks\Restoran console appp\obj\Debug\net9.0\ref\Restoran Console App.dll
+C:\Users\geniu\Desktop\VS 2022 - C# Tasks\Restoran console appp\obj\Debug\net9.0\Restoran Console App.csproj.AssemblyReference.cache
+C:\Users\geniu\Desktop\VS 2022 - C# Tasks\Restoran console appp\bin\Debug\net9.0\Spectre.Console.dll
+C:\Users\geniu\Desktop\VS 2022 - C# Tasks\Restoran console appp\obj\Debug\net9.0\Restoran.44F57D97.Up2Date

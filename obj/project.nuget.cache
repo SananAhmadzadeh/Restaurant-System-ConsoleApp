@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "t0Wcif7rjAg=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\geniu\\Desktop\\VS 2022 - C# Tasks\\Restoran console appp\\Restoran Console App.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\geniu\\.nuget\\packages\\spectre.console\\0.54.0\\spectre.console.0.54.0.nupkg.sha512"
+  ],
+  "logs": []
+}
